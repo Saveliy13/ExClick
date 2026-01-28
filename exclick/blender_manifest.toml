@@ -1,0 +1,16 @@
+[package]
+id = "exclick"
+version = "1.0.0"
+name = "ExClick"
+tagline = "Professional TA tools for Unity/Unreal pipeline"
+maintainer = "izmailov.s.d@gmail.com"
+description = "Automates mesh preparation and export for Game Engines (Unity/Unreal). Includes tools for pivot placement, transform cleanup, mesh validation, and batch FBX export."
+type = "add-on"
+tags = ["Game Engine", "Export", "Pipeline", "FBX"]
+website = "https://github.com/Saveliy13/ExClick.git"
+
+[blender]
+minimum_version = "4.2.0"
+
+[permissions]
+files = "Required to export FBX files to user-specified directories"

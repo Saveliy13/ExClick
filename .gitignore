@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Blender
+*.blend
+*.blend1
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
