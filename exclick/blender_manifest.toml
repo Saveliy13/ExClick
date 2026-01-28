@@ -1,6 +1,6 @@
-[package]
+schema_version = "1.0.0"
 id = "exclick"
-version = "1.0.0"
+version = "1.0.1"
 name = "ExClick"
 tagline = "Professional TA tools for Unity/Unreal pipeline"
 maintainer = "izmailov.s.d@gmail.com"
@@ -8,9 +8,8 @@ description = "Automates mesh preparation and export for Game Engines (Unity/Unr
 type = "add-on"
 tags = ["Game Engine", "Export", "Pipeline", "FBX"]
 website = "https://github.com/Saveliy13/ExClick.git"
-
-[blender]
-minimum_version = "4.2.0"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-2.0-or-later"]
 
 [permissions]
 files = "Required to export FBX files to user-specified directories"
