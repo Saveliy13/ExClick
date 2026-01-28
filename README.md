@@ -1,50 +1,61 @@
-# ExClick
+# 🚀 ExClick: Smart Game-Ready Pipeline for Blender
 
-**ExClick** is a Blender 4.2+ extension designed to automate the workflow of preparing and exporting static meshes for Game Engines like **Unreal Engine 5** and **Unity**.
+**ExClick** is a professional Technical Art toolset designed to automate the tedious process of preparing and exporting assets from Blender to modern Game Engines (Unreal Engine 5, Unity, Godot). 
 
-It handles the tedious tasks: fixing pivots, resetting transforms, checking for bad topology, and batch exporting.
+Built by a Technical Artist for Artists, it ensures every mesh is technically sound and engine-ready with a single click.
 
-## Features
+---
 
-### 🛠 Preparation & Cleanup
-- **One-Click Prep:** Automatically applies transforms, resets rotation, and moves objects to world origin.
-- **Fix Orientation:** Rotates objects to match Game Engine standards (Forward -Z, Up Y).
-- **Smart Pivot:** Calculates the exact bottom-center of the mesh (even for rotated objects) and sets the Origin there.
-- **Renaming:** Auto-adds prefixes (e.g., `SM_`) to objects.
+## 📺 Visual Guide
 
-### 🔍 Validation
-- **Mesh Check:** Scans for N-gons (>4 verts) and Zero-Area faces.
-- **Visual Debugging:** Creates visual "spikes" pointing to problematic geometry so you can find them easily.
-- **Cleanup:** One button to remove visualization spikes after fixing.
+| 🛠 Smart Preparation | 🔍 Mesh Validation |
+| :--- | :--- |
+| ![Smart Prep Demo](https://github.com/user-attachments/assets/18ad94d5-d4ae-4fd4-8f2e-0d40ab32cc8c) | ![Validation Demo](https://github.com/user-attachments/assets/6ddfc6ad-8169-489b-a868-5ea2d8e8f630) |
+| *Auto-apply transforms, center objects, and add prefixes.* | *Find N-gons and zero-area faces with visual debug spikes.* |
 
-### 📦 Export
-- **Batch Export:** Save every selected object as a separate `.fbx` file.
-- **Single Export:** Merge selected objects into one `.fbx`.
-- **Collection Folders:** Automatically create subfolders based on the object's collection name.
-- **Triangulation:** Optional triangulation during export to ensure consistent shading in-engine.
+---
 
-## Installation
+## ✨ Key Features
 
-1. Download the `.zip` file from the Releases page.
-2. Open Blender 4.2+.
-3. Go to **Edit -> Preferences -> Get Extensions**.
-4. Click the arrow in the top-right corner -> **Install from Disk...**
+### 🏗 Preparation & Cleanup
+- **One-Click Prep:** Instantly applies all transforms (Location, Rotation, Scale) and moves the object to the world origin.
+- **Smart Pivot:** Automatically calculates the bounding box and aligns the Origin to the **Bottom Center** — the industry standard for props and modular environment pieces.
+- **Automated Naming:** Batch-adds user-defined prefixes (e.g., `SM_` for Static Meshes) to all selected objects.
+
+### 🔍 Pipeline Validation (QA)
+- **Topology Scanner:** Identifies N-gons (>4 vertices) and Zero-Area faces that cause shading artifacts in-engine.
+- **Visual Debug Spikes:** Generates temporary visual indicators ("spikes") pointing directly to problematic areas of the mesh for quick fixing.
+- **One-Button Cleanup:** Instantly removes all validation helpers once the mesh is fixed.
+
+### 📦 Batch Export
+- **Smart Batching:** Exports every selected object as a separate `.fbx` file while maintaining local pivots.
+- **Collection Awareness:** (Upcoming) Automated folder structure generation based on Blender Collections.
+
+---
+
+## ⚙️ Technical Specs
+- **Target Version:** Blender 4.2+ (Full support for the new Extensions system).
+- **Architecture:** Modular Python codebase (PEP8 compliant) designed for high performance and stability.
+- **Context Sensitive:** Supports multi-object editing and batch operations.
+
+---
+
+## 📦 Installation
+
+1. Download the latest **ExClick_v1.x.x.zip** from the [Releases](https://github.com/Saveliy13/ExClick/releases) page.
+2. Open Blender 4.2 or newer.
+3. Navigate to **Edit -> Preferences -> Get Extensions**.
+4. Click the **arrow icon** in the top-right corner and select **Install from Disk...**
 5. Select the downloaded `.zip` file.
 
-## Usage
+---
 
-The tool is located in the **N-Panel (Sidebar) -> ExClick** tab.
+## 🛠 About the Developer
+Developed by **Saveliy Izmailov**, a Technical Artist with 4+ years of experience specializing in procedural workflows and pipeline automation.
 
-1. Select your mesh objects.
-2. Adjust settings (Prefix, Rotation, etc.).
-3. Click **Prepare for Export**.
-4. Click **Validate Mesh** to ensure geometry is clean.
-5. Select an export path and click **Export FBX**.
+- **LinkedIn:** [Saveliy Izmailov](https://www.linkedin.com/in/saveliy-izmailov/)
+- **ArtStation:** [Portfolio](https://www.artstation.com/saveliy)
+- **Project Repo:** [GitHub/ExClick](https://github.com/Saveliy13/ExClick)
 
-## Requirements
-
-- Blender 4.2 or higher.
-
-## License
-
-GPL-3.0
+---
+*"Turning manual technical debt into a one-click solution."*
