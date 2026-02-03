@@ -1,4 +1,4 @@
-# 🚀 ExClick: Smart Game-Ready Pipeline for Blender
+# 🚀 ExClick: One-click export from Blender to UE5, Unity, Godot
 
 **ExClick** is a professional Technical Art toolset designed to automate the tedious process of preparing and exporting assets from Blender to modern Game Engines (Unreal Engine 5, Unity, Godot). 
 
